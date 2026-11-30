@@ -135,7 +135,7 @@ void loop() {
     Serial.println(postStr);                         
    }
 
-   if (counter == 25000000) {
+   if (counter == 250000000) {
     Serial.print("Counter: ");
     Serial.println(counter);
     counter = 0;
